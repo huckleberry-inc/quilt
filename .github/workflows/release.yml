@@ -7,8 +7,12 @@ on:
 
 concurrency: ${{ github.workflow }}-${{ github.ref }}
 
+permissions: {}
+
 jobs:
   release:
+    permissions:
+      contents: read
     name: Release
     runs-on: ubuntu-latest
     steps:

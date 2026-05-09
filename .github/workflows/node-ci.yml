@@ -5,8 +5,12 @@ on:
   push:
     branches: [main, changeset-release/*]
 
+permissions: {}
+
 jobs:
   node-tests:
+    permissions:
+      contents: read
     runs-on: ubuntu-latest
     name: 'Test (Node ${{ matrix.node-version }}, React ${{ matrix.react-version }})'
     strategy:

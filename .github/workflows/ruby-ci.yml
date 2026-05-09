@@ -5,8 +5,12 @@ on:
   push:
     branches: [main]
 
+permissions: {}
+
 jobs:
   ruby-tests:
+    permissions:
+      contents: read
     runs-on: ubuntu-latest
     name: 'Test (Ruby ${{ matrix.ruby-version }})'
     strategy:

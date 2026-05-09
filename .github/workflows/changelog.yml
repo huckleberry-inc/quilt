@@ -9,8 +9,12 @@ on:
       - synchronize
       - reopened
 
+permissions: {}
+
 jobs:
   check:
+    permissions:
+      contents: read
     if: |
       !contains(github.event.pull_request.head.ref, 'changeset-release') &&
       !contains(github.event.pull_request.labels.*.name, '🤖 Skip Changelog')
