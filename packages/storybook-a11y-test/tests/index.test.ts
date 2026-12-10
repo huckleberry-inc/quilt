@@ -21,11 +21,13 @@ describe('can test a story', () => {
 
   beforeAll(() => {
     return new Promise((resolve, reject) => {
-      // node 18/20 and webpack 4 do not play nice together.
+      // node 18/20/24 and webpack 4 do not play nice together.
       // this can be removed once we update storybook to v7, and thus
       // remove the dependency on webpack 4
       const env =
-        process.version.startsWith('v18.') || process.version.startsWith('v20.')
+        process.version.startsWith('v18.') ||
+        process.version.startsWith('v20.') ||
+        process.version.startsWith('v24.')
           ? // eslint-disable-next-line no-process-env
             {...process.env, NODE_OPTIONS: '--openssl-legacy-provider'}
           : undefined;
