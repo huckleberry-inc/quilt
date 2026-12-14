@@ -94,7 +94,7 @@ export interface GraphQlError {
 }
 
 export const GRAPHQL_ENDPOINT =
-  'https://worldwide-server.huckleberry-inc.workers.dev/graphql';
+  'https://worldwide-server.huckleberry-inc.com/graphql';
 export enum GraphqlOperationName {
   Countries = 'getCountries',
   Country = 'getCountry',
